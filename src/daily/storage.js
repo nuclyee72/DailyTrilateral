@@ -16,7 +16,7 @@ export function maxGuessesFor(variant) {
 // 스탠다드는 기존 사용자의 저장 기록과 호환되도록 키를 그대로 두고, 익스텐디드만 별도 키
 // 아래에 새로 쌓는다(§ "필요하면 별도 키로 저장하도록 확장 가능"에서 예고했던 그 확장).
 const PROGRESS_KEY = (date, variant) => (variant === 'extended' ? `trilateral:progress:extended:${date}` : `trilateral:progress:${date}`);
-const STATS_KEY = (variant) => (variant === 'extended' ? 'trilateral:stats:extended' : 'trilateral:stats');
+export const STATS_KEY = (variant) => (variant === 'extended' ? 'trilateral:stats:extended' : 'trilateral:stats');
 
 function readJSON(key) {
   try {
